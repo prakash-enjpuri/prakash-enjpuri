@@ -135,8 +135,8 @@ Adept at translating business needs into technical solutions — from designing 
 |----------|---------|
 | ✉️ **Email** | [eprakash416@gmail.com](mailto:eprakash416@gmail.com) |
 | 📞 **Phone** | (469) 630-1176 |
-| 💼 **LinkedIn** | [Add your LinkedIn URL here] |
-| 🏆 **Kaggle** | [Add your Kaggle URL here] |
+| 💼 **LinkedIn** | [https://www.linkedin.com/in/prakash-e100/] |
+
 
 ---
 
